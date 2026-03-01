@@ -107,3 +107,23 @@ nav a:hover {
 button svg {
   vertical-align: middle;
 }
+
+.btn-delete {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #2e2e2e;
+  border: none;
+  color: #ff5252;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 6px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.btn-delete:hover {
+  background: #ff5252;
+  color: white;
+  transform: scale(1.1);
+}
